@@ -6,6 +6,7 @@
 [![Deploy Docs](https://github.com/ApplebaumIan/tu-cis-4398-docs-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api/actions/workflows/deploy.yml)
 [![Documentation Website Link](https://img.shields.io/badge/-Documentation%20Website-brightgreen)](https://capstone-projects-2025-fall.github.io/project-001-aac-api/)
 [![NPM Version](https://img.shields.io/npm/v/aac-voice-api?style=flat&logo=npm)](https://www.npmjs.com/package/aac-voice-api)
+[![npm downloads](https://img.shields.io/npm/dm/aac-voice-api?style=flat&logo=npm)](https://www.npmjs.com/package/aac-voice-api)
 
 
 </div>
