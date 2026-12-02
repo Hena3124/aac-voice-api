@@ -3,7 +3,7 @@
 # AACcommodate API
 
 [![Report Issue on Jira](https://img.shields.io/badge/Report%20Issues-Jira-0052CC?style=flat&logo=jira-software)](https://temple-cis-projects-in-cs.atlassian.net/jira/software/c/projects/AAC/issues?jql=project%20%3D%20%22AAC%22%20ORDER%20BY%20created%20DESC)
-[![Deploy Docs](https://github.com/ApplebaumIan/tu-cis-4398-docs-template/actions/workflows/deploy.yml/badge.svg)](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api/actions/workflows/deploy.yml)
+[![Deploy Docs](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api/actions/workflows/deploy.yml/badge.svg)](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api/actions/workflows/deploy.yml)
 [![Documentation Website Link](https://img.shields.io/badge/-Documentation%20Website-brightgreen)](https://capstone-projects-2025-fall.github.io/project-001-aac-api/)
 [![NPM Version](https://img.shields.io/npm/v/aac-voice-api?style=flat&logo=npm)](https://www.npmjs.com/package/aac-voice-api)
 [![npm downloads](https://img.shields.io/npm/dm/aac-voice-api?style=flat&logo=npm)](https://www.npmjs.com/package/aac-voice-api)
@@ -45,7 +45,7 @@ For a comprehensive guide to our npm library, refer to our [Getting Started Page
 - Clone this Github repo [Sample Coloring Game](https://github.com/Russo903/aac-voice-api-milestone-demo-1.git)
 
 - Once cloned, enter the root folder of the project and run command ```npm install``` 
-- Once all pacakages have been installed, run the game using the command ```npm run dev```
+- Once all packages have been installed, run the game using the command ```npm run dev```
     - To use the "Online" mode, you must have the backend service running by following the steps [here](#Setting-up-Backend-Transcription-for-Online-mode)
     - Browser must be in "Light mode" to see dialog box clearly
   
@@ -80,18 +80,15 @@ import { AACVoiceAPI } from 'aac-voice-api';
 const voice = new AACVoiceAPI();
 
 // Add a voice command
-voice.addVoiceCommand(
-  name: "jump",
-  action: () => console.log("player jumped"),
-);
+await voice.addVoiceCommand('jump', () => console.log('player jumped'));
 
 // Initialize the API in offline mode
 // Recommended Whisper model: https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny.bin
-voice.initiate("offline", "url", "en");
+await voice.initiate({ mode: 'offline', modelUrl: '/models/ggml-tiny.bin', language: 'en' });
 
-//Initialize the API in online **Note requires the backend of our project to be running also
-//During development "domain" would be http://localhost:8000
-voice.initiate("online", "domain", false);
+// Or initialize in online mode (requires the backend of this project to be running)
+// During development the backend runs at http://localhost:8000
+// await voice.initiate({ mode: 'online', modelUrl: 'http://localhost:8000' });
 
 // Start listening for voice commands
 voice.start();
