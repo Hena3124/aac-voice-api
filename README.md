@@ -11,20 +11,9 @@
 
 </div>
 
-## My contributions (Hena Patel)
+## About this project
 
-AACcommodate was a five-person team capstone at Temple University (Fall 2025). This copy lives on my profile; the original team repository is [Capstone-Projects-2025-Fall/project-001-aac-api](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api).
-
-My part was the command-matching layer: the code that decides which game command a spoken word means.
-
-- **Synonym matching:** `SynonymResolver` (`src/SynonymResolver.ts`) looks up "means like" synonyms from the free DataMuse API, with an in-memory cache and error handling, plus its test file ([820c4ba](https://github.com/Hena3124/aac-voice-api/commit/820c4bafdb87fcd5c1bd5cff4410e385b7e274f4), [697905c](https://github.com/Hena3124/aac-voice-api/commit/697905c2dadea86ab828e73df39af4fb6ddd8e22)).
-- **Three-step command lookup:** integrated the resolver into `CommandConverter`, so a spoken word is matched as a direct command first, then as a synonym the developer registered, then as an API synonym ([7d6ff53](https://github.com/Hena3124/aac-voice-api/commit/7d6ff537d2db1e49b456a9c257c48ab4c499bdb5)).
-- **Command library and mapping:** `commandLibrary.ts` and `commandMapping.ts`, with tests ([e70fffb](https://github.com/Hena3124/aac-voice-api/commit/e70fffb9b17cee7acb3211742e6ffe0474525b79), [5a4c303](https://github.com/Hena3124/aac-voice-api/commit/5a4c303868908054c4eb37e2aa08fa63990833e1)).
-- **Clear results for game developers:** `addVoiceCommand` returns a `CommandAddResult` listing which synonyms were registered, and returns an explicit error for an empty or duplicate command name ([2dde2a9](https://github.com/Hena3124/aac-voice-api/commit/2dde2a9610f79d04398c4b572aef3350d83ff5c7), [0c576af](https://github.com/Hena3124/aac-voice-api/commit/0c576af7f4dcb9b989773274b55089d647bc61e5)).
-- **Stable CI:** mocked the DataMuse API in the synonym tests to stop CI/CD timeouts ([81c0aaf](https://github.com/Hena3124/aac-voice-api/commit/81c0aaf676640f22bdf372f0871a6f8182313453)).
-- **Command history and design docs:** the command-history log and popup ([14dfbbe](https://github.com/Hena3124/aac-voice-api/commit/14dfbbef6e755c7ab73b15238dc5c8fec0c2eee6)), use-case descriptions ([db269a0](https://github.com/Hena3124/aac-voice-api/commit/db269a092ff603f46618b7f01d3977dbbbdfff33)) and the component overview ([17ef7c1](https://github.com/Hena3124/aac-voice-api/commit/17ef7c13946392d92225fa3675e221a291357c12)).
-
-Speech transcription, audio processing and phonetic/confidence matching were built by teammates (see Collaborators below).
+AACcommodate is a team capstone project built by a five-person team at Temple University (Fall 2025); the original repository is [Capstone-Projects-2025-Fall/project-001-aac-api](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api). My part was the command-matching layer, which maps a spoken word to a game command, including synonym lookup through the DataMuse API. The full team is listed under Collaborators below.
 
 # Getting Started
 
