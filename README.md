@@ -13,7 +13,7 @@
 
 ## About this project
 
-AACcommodate is a team capstone project built by a five-person team at Temple University (Fall 2025); the original repository is [Capstone-Projects-2025-Fall/project-001-aac-api](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api). My part was the command-matching layer, which maps a spoken word to a game command, including synonym lookup through the DataMuse API. The full team is listed under Collaborators below.
+AACcommodate is a team capstone project built by a five-person team at Temple University (Fall 2025); the original repository is [Capstone-Projects-2025-Fall/project-001-aac-api](https://github.com/Capstone-Projects-2025-Fall/project-001-aac-api). I built the command-matching layer, which decides which game command a spoken word means. That includes synonym lookup through the DataMuse API with caching, the command library, and their tests (24 of the project's ~350 commits). The library is published on npm as [`aac-voice-api`](https://www.npmjs.com/package/aac-voice-api), has a 128-test Vitest suite, and uses GitHub Actions for CI (lint, type check, tests and build) and for deploying the docs site. The full team is listed under Collaborators below.
 
 # Getting Started
 
